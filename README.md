@@ -4,7 +4,7 @@
   <img src="https://img.shields.io/badge/status-learning-blue?style=flat-square" alt="learning">
 </p>
 
-> Currently learning software development.
+> Currently learning CUDA ＆ RTC & YOLO
 
 💪 **My Current Skills**
 
